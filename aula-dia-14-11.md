@@ -1,0 +1,113 @@
+# Ubuntu Linux – Resumo Rápido
+
+Ubuntu é uma distribuição Linux baseada no Debian, conhecida por ser fácil de usar, estável e focada em acessibilidade para usuários iniciantes e avançados.
+
+Principais características
+
+Gratuito e open source
+
+Interface amigável (GNOME por padrão)
+
+Grande comunidade e farto suporte online
+
+Atualizações regulares: versões LTS (Long Term Support) com 5 anos de suporte
+
+Ótimo para estudo, desenvolvimento, servidores e desktop
+
+Vantagens
+
+Instalação simples
+
+Grande compatibilidade de hardware
+
+Repositórios com milhares de softwares
+
+Seguro por padrão (permissões e atualizações constantes)
+
+Onde é usado
+
+Desktops pessoais
+
+Servidores (muito popular em cloud: AWS, Azure, Google Cloud)
+
+Ambientes de desenvolvimento
+
+
+## Manjaro Linux – Resumo Rápido
+
+Manjaro é uma distribuição Linux baseada no Arch Linux, porém muito mais fácil de usar, com foco em praticidade, estabilidade e desempenho.
+
+Principais características
+
+Gratuito e open source
+
+Usa o modelo rolling release (sempre atualizado, sem reinstalar)
+
+Mantém estabilidade, pois os pacotes passam por testes antes de chegar ao usuário
+
+Várias interfaces: XFCE (mais leve), KDE Plasma, GNOME
+
+Vantagens
+
+Mais fácil que Arch, mas com grande poder e flexibilidade
+
+Ótimo desempenho e pacotes sempre atualizados
+
+Possui o Pamac, gerenciador de software gráfico simples
+
+Suporte ao AUR (repositório enorme de softwares do Arch)
+
+Onde é usado
+
+Desktops pessoais
+
+Usuários que querem performance e atualizações rápidas
+
+Pessoas que gostam da filosofia Arch, mas sem instalar tudo manualmente
+
+### O que é o DistroSea.com
+
+É um site que permite testar distribuições Linux (e alguns BSD) diretamente no navegador, sem precisar baixar ISO ou instalar nada. 
+DistroSea
++2
+linux-os.net
++2
+
+Usa máquinas virtuais na nuvem para rodar os sistemas operacionais, com interface via navegador (provavelmente via noVNC). 
+Computer Hoy
++1
+
+Suporta mais de 60 distribuições, e já conta com mais de 400 versões diferentes para teste. 
+[linux-os.net](https://linux-os.net/distrosea-ya-ofrece-mas-de-400-versiones-de-distribuciones-para-probar-online/?utm_source=chatgpt.com)
+
+Vantagens
+
+Permite “experimentar” distros sem comprometer seu computador. 
+Computer Hoy
++1
+
+Interface visual limpa e bem organizada. 
+[linux-os.net](https://linux-os.net/distrosea-ya-ofrece-mas-de-400-versiones-de-distribuciones-para-probar-online/?utm_source=chatgpt.com)
+
+Pode ajudar quem está indeciso sobre qual distro usar, testando antes de instalar.
+
+Limitações
+
+Nem sempre há conexão com a internet para todos os usuários: segundo relatos, o acesso à rede pode estar restrito para usuários não logados. 
+Linux Adictos
++2
+Reddit
++2
+
+Não é indicado para uso produtivo intenso: serve mais para explorar a interface ou testar “a sensação” de uma distro. 
+[Reddit](https://www.reddit.com/r/linux4noobs/comments/1k1lpe7?utm_source=chatgpt.com)
+
+As máquinas virtuais são “live”: geralmente sem disco persistente para instalar coisas ou salvar alterações. 
+[Reddit](https://www.reddit.com/r/freebsd/comments/1daq0a9?utm_source=chatgpt.com)
+
+Segurança / Confiança
+
+O site aparece em análises de segurança com score médio segundo o Scam Detector. 
+[Scam Detector](https://www.scam-detector.com/validator/distrosea-com-review/?utm_source=chatgpt.com)
+
+Já no ScamAdviser, seu score é “médio a bom”, indicando que não há sinais claros de golpe.
