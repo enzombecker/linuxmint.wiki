@@ -217,16 +217,16 @@ como ver os discos de armazenamento
 <img width="1440" height="801" alt="Captura de tela discos " src="https://github.com/user-attachments/assets/a9360dad-a4b2-4b5d-baf5-f1c5035d5fd4" />
 
 ## comandos git 
-git clone https://github.com/vaamonde/linuxmint
+git clone link do seu repositorio
 git pull
 
 git add .
 git commit -m "SENAC Tatuapé"
 git push
 
-git config --global user.name "Robson Vaamonde"
+git config --global user.name "seu nme "
 
-git config --global user.email robsonvaamonde@gmail.com
+git config --global user.email "email"
 
 git config --list
 
