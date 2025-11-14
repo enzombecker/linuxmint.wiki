@@ -113,4 +113,103 @@ O site aparece em análises de segurança com score médio segundo o Scam Detect
 Já no ScamAdviser, seu score é “médio a bom”, indicando que não há sinais claros de golpe.
 
 
-## 
+## ✅ Como baixar o Linux (procedimento básico)
+1. Escolha a distribuição
+
+As mais comuns para iniciantes:
+
+Ubuntu
+
+Linux Mint
+
+Fedora
+
+Manjaro
+
+(Se quiser, digo qual é melhor para você.)
+
+2. Acesse o site oficial
+
+Muito importante baixar sempre do site oficial.
+
+Exemplos:
+
+Ubuntu: ubuntu.com/download
+
+Mint: linuxmint.com/download
+
+Fedora: getfedora.org
+
+Manjaro: manjaro.org/download
+
+3. Baixe a ISO
+
+No site, procure por:
+
+Download
+
+ISO
+
+Edition / Desktop / Version
+
+Clique para baixar o arquivo .iso — ele é a imagem do sistema.
+
+4. Crie um pendrive bootável
+
+Você precisa de um pendrive de 8GB ou mais.
+
+Use um desses programas:
+
+Rufus (Windows)
+
+Balena Etcher (Windows/Linux/Mac)
+
+Ventoy (Windows/Linux)
+
+Procedimento:
+
+Abra o Rufus/Etcher
+
+Escolha o pendrive
+
+Selecione o arquivo .iso
+
+Clique em Start / Flash / Gravar
+
+5. Reinicie o PC e entre no Boot Menu
+
+Geralmente ao ligar o computador, pressionando:
+
+F12, F2, ESC, DEL (depende do modelo)
+
+Selecione o pendrive na lista.
+
+6. Escolha entre "Testar" ou "Instalar"
+
+A maioria das distros oferece:
+
+Try / Testar sem instalar
+
+Install / Instalar no HD
+
+7. Siga o instalador
+
+O processo geralmente pede:
+
+Idioma
+
+Layout do teclado
+
+Tipo de instalação
+
+Partição
+
+Nome de usuário e senha
+
+Depois clique em Instalar.
+
+8. Reinicie e pronto
+
+Remova o pendrive quando o sistema pedir e reinicie o computador.
+
+## telas importante
