@@ -65,6 +65,9 @@ Usuários que querem performance e atualizações rápidas
 
 Pessoas que gostam da filosofia Arch, mas sem instalar tudo manualmente
 
+<img width="1279" height="806" alt="Captura de tela manjaro" src="https://github.com/user-attachments/assets/4dc8c7fa-922b-4a6d-823e-8a865013d802" />
+
+
 ## O que é o DistroSea.com
 
 É um site que permite testar distribuições Linux (e alguns BSD) diretamente no navegador, sem precisar baixar ISO ou instalar nada. 
