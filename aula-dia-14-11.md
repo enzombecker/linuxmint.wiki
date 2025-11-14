@@ -215,3 +215,32 @@ Remova o pendrive quando o sistema pedir e reinicie o computador.
 ## telas importante
 como ver os discos de armazenamento
 <img width="1440" height="801" alt="Captura de tela discos " src="https://github.com/user-attachments/assets/a9360dad-a4b2-4b5d-baf5-f1c5035d5fd4" />
+
+## comandos git 
+git clone https://github.com/vaamonde/linuxmint
+git pull
+
+git add .
+git commit -m "SENAC Tatuapé"
+git push
+
+git config --global user.name "Robson Vaamonde"
+
+git config --global user.email robsonvaamonde@gmail.com
+
+git config --list
+
+git add .
+git commit -m "Windows 10"
+git push
+
+##  Teclas de Atalho do Terminal
+a) Ctrl + Alt + T: Terminal
+b) Ctrl + D: Comando exit
+c) Ctrl + Alt + Backspace: Finalizar ambiente gráfico
+d) Ctrl + Alt + F? (F1 até F7): Bash/Shell (puro)
+F1 até F6: Terminal
+F7: Ambiente Gráfico 
+e) Ctrl + L: clear
+f) TAB (tabulador): Auto-Complemento
+g) Ctrl + Alt + L: Bloquear a Tela
