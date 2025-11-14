@@ -213,4 +213,5 @@ Depois clique em Instalar.
 Remova o pendrive quando o sistema pedir e reinicie o computador.
 
 ## telas importante
+como ver os discos de armazenamento
 <img width="1440" height="801" alt="Captura de tela discos " src="https://github.com/user-attachments/assets/a9360dad-a4b2-4b5d-baf5-f1c5035d5fd4" />
