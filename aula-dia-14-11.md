@@ -111,3 +111,6 @@ O site aparece em análises de segurança com score médio segundo o Scam Detect
 [Scam Detector](https://www.scam-detector.com/validator/distrosea-com-review/?utm_source=chatgpt.com)
 
 Já no ScamAdviser, seu score é “médio a bom”, indicando que não há sinais claros de golpe.
+
+
+## 
