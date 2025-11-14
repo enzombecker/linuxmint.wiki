@@ -65,7 +65,7 @@ Usuários que querem performance e atualizações rápidas
 
 Pessoas que gostam da filosofia Arch, mas sem instalar tudo manualmente
 
-### O que é o DistroSea.com
+## O que é o DistroSea.com
 
 É um site que permite testar distribuições Linux (e alguns BSD) diretamente no navegador, sem precisar baixar ISO ou instalar nada. 
 DistroSea
