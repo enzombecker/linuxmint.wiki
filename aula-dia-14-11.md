@@ -32,6 +32,7 @@ Servidores (muito popular em cloud: AWS, Azure, Google Cloud)
 
 Ambientes de desenvolvimento
 
+<img width="1440" height="792" alt="Captura de tela ubuntu028" src="https://github.com/user-attachments/assets/a9731deb-3423-473a-8533-856b351585c7" />
 
 ## Manjaro Linux – Resumo Rápido
 
