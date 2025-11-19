@@ -85,3 +85,64 @@ OEM
 
 Kernel-OEM
 Por fim, foi treinado o Kernel-OEM, entendendo sua função como uma versão mais nova e otimizada do kernel, projetada para computadores e hardwares mais recentes.
+
+O que é o kernel Linux?
+
+É o núcleo do sistema operacional Linux.
+É a parte principal que faz tudo funcionar.
+
+Para que serve?
+
+Ele é responsável por:
+
+Controlar o hardware (CPU, memória, disco, rede etc.)
+
+Conectar programas ao hardware
+
+Gerenciar processos (o que roda e quando)
+
+Garantir segurança e acesso aos recursos
+
+Resumo final:
+O kernel Linux é o núcleo que gerencia o hardware e permite que o sistema e os programas funcionem corretamente.
+O que é OEM?
+
+É um termo usado para indicar que algo vem de fábrica, feito ou fornecido diretamente pelo fabricante original.
+
+Onde é usado?
+
+Computadores: Windows OEM é a versão que já vem instalada no PC novo.
+
+Peças de hardware: peças OEM são feitas pelo fabricante, mas podem vir sem caixa bonita ou acessórios.
+
+Licenças de software: licenças OEM só funcionam no computador onde foram instaladas pela primeira vez.
+
+Resumo:
+
+OEM = produto ou licença original que vem direto do fabricante, geralmente usada em PCs montados e equipamentos de fábrica.
+
+✅ O que é o “kernel OEM”?
+O kernel OEM é uma versão especial do kernel Linux criada para fabricantes de computadores (OEM = empresas que vendem PCs).
+Ele costuma vir em distros como Ubuntu OEM, Ubuntu LTS OEM, etc.
+✅ Para que serve?
+O kernel OEM serve para:
+
+
+Dar suporte a hardware muito novo (placas de vídeo, Wi-Fi, processadores recém-lançados)
+
+
+Garantir compatibilidade em computadores novos vendidos por fabricantes
+
+
+Corrigir problemas específicos de modelos de notebook/PC
+
+
+Oferecer estabilidade e drivers atualizados antes de chegarem ao kernel normal da distro
+
+
+🔎 Resumo final:
+Kernel OEM = kernel Linux otimizado pelos fabricantes para dar suporte a hardware novo e garantir que o PC funcione perfeitamente logo de fábrica.
+
+# resultado vm linux-mint
+<img width="1433" height="894" alt="image" src="https://github.com/user-attachments/assets/46827061-9d67-4f1b-b95f-55b65d832220" />
+
