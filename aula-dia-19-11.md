@@ -141,7 +141,17 @@ Oferecer estabilidade e drivers atualizados antes de chegarem ao kernel normal d
 
 
 🔎 Resumo final:
-Kernel OEM = kernel Linux otimizado pelos fabricantes para dar suporte a hardware novo e garantir que o PC funcione perfeitamente logo de fábrica.
+Kernel OEM = kernel Linux otimizado pelos fabricantes para dar suporte a hardware novo e garantir que o PC funcione perfeitamente logo de 
+fábrica.
+
+sudo uname -a
+sudo apt update
+sudo apt install linux-oem-24.04d
+sudo reboot
+sudo uname -a
+
+<img width="1432" height="899" alt="Captura de tela de 2025-11-19 16-37-21" src="https://github.com/user-attachments/assets/50cd09d1-b887-4d66-88e7-8c1c691c0638" />
+
 
 # resultado vm linux-mint
 <img width="1433" height="894" alt="image" src="https://github.com/user-attachments/assets/46827061-9d67-4f1b-b95f-55b65d832220" />
